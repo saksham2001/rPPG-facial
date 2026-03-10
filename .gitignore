@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+.pytest_cache/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+*.conda
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Compiled / cached model weights (large binaries)
+*.pth
+*.pkl
+*.npy
+*.npz
+
+# Logs
+*.log
+
+# Docs build
+docs/_build/
