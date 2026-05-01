@@ -2,6 +2,7 @@
 
 **Authors:** Mohamed Elgendi, Emilie Rolland-Piegue, Saksham Bhutani, Carlo Menon
 
+
 ## Overview
 
 This code evaluates 18 anatomical facial landmarks as Regions of Interest (ROIs) for remote photoplethysmography (rPPG)-based heart-rate estimation. It compares single-landmark performance against combinations of landmarks across three public datasets (MR-NIRP, UBFC-PHYS, LGI-PPGI). The rPPG signal is extracted using the chrominance-based CHROM method via an extended version of the [pyVHR](https://github.com/phuselab/pyVHR) framework.
